@@ -110,18 +110,18 @@ public class SortingSearching
     }
 
     
- // 🔹 QUICK SORT (ID)
+ 
     void quickSort()
     {
         Node1[] arr = list.toArray();
-        quick(arr, 0, arr.length - 1);  // si=0, ei=last index
+        quick(arr, 0, arr.length - 1);  
         list.fromArray(arr);
     }
 
-    // Recursive quick sort
+    
     void quick(Node1[] arr, int si, int ei)
     {
-        if (si < ei)  // more than one element
+        if (si < ei)  
         {
             int mi = partition(arr, si, ei);  
             quick(arr, si, mi - 1);           
@@ -129,7 +129,7 @@ public class SortingSearching
         }
     }
 
-    // Partition method
+
     int partition(Node1[] arr, int si, int ei)
     {
         Node1 pivot = arr[ei];  
